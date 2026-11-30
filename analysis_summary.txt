@@ -1,0 +1,25 @@
+GSE42568 analysis summary
+=========================
+GEO accession: GSE42568
+Platform: GPL570
+Probe annotation: MyGene.info reporter mapping (Affymetrix NetAffx)
+Organism: Homo sapiens
+Comparison: breast cancer versus normal breast tissue
+Expression values: processed log2 GC-RMA
+
+Normal samples: 17
+Tumor samples: 104
+Probes after quality control: 54675
+Mapped genes: 20716
+Significant genes: 3790
+Upregulated genes: 1905
+Downregulated genes: 1885
+
+Adjusted p-value threshold: 0.05
+Absolute log2 fold-change threshold: 1.0
+Differential expression: Welch's t-test
+Multiple testing correction: Benjamini-Hochberg
+
+This analysis uses processed microarray data.
+The Python t-test workflow is not equivalent to limma.
+Interpret enrichment results in light of the study design and gene universe.
